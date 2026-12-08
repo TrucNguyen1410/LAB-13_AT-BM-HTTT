@@ -1,0 +1,17 @@
+# Maven build output
+target/
+
+# NetBeans
+nbproject/private/
+build/
+dist/
+
+# Dữ liệu sinh ra khi chạy (khóa trao đổi cục bộ)
+data_lab4/
+
+# IDE / OS
+.idea/
+*.iml
+.vscode/
+Thumbs.db
+desktop.ini
